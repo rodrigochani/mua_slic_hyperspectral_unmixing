@@ -62,7 +62,7 @@ Runs from 9 April 2025 on a laptop CPU (`results/run_log_excerpt.txt`):
 
 ```bash
 # 1. Re-run the unmixing (creates ./HySUPP; install its requirements as described in HySUPP's README)
-./run_mua_slic.sh
+bash run_mua_slic.sh
 
 # 2. Plot the stored results
 pip install -r requirements.txt
