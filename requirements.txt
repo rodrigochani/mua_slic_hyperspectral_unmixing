@@ -1,0 +1,3 @@
+# plotting only; HySUPP has its own requirements (see run_mua_slic.sh)
+pandas
+matplotlib
